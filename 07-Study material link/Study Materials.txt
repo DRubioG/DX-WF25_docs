@@ -1,0 +1,44 @@
+Note: ① The following are ESP32-C2 related learning materials collected from the Internet, for reference only
+② Some of the modules linked below are other series models of ESP32, please pay attention when referring
+
+==========================================
+1. VSCode+ESP-IDF environment construction:
+https://www.bilibili.com/video/BV1V24y1T75n?spm_id_from=333.788.videopod.sections&vd_source=4d0c1fe4b67b2edc75aeca753db63516
+
+========================================
+2. ESP-IDF Environment construction:
+https://www.bilibili.com/video/BV1to4y177ko?spm_id_from=333.788.videopod.sections&vd_source=4d0c1fe4b67b2edc75aeca753db63516
+
+https://blog.csdn.net/qq_40223624/article/details/130789905
+
+=========================================
+3. ESP32 environment construction (Integration):
+https://www.cnblogs.com/easy5weikai/p/17124123.html
+
+=========================================
+4. ESP-IDF Project Structure Description:
+https://www.bilibili.com/video/BV18keGeaEhE/?spm_id_from=333.337.search-card.all.click&vd_source=4d0c1fe4b67b2edc75aeca753db63516
+
+=========================================
+5. ESP32 Firmware burning tutorial:
+https://www.bilibili.com/video/BV1MG411X7zB/?spm_id_from=333.999.0.0&vd_source=4d0c1fe4b67b2edc75aeca753db63516
+
+=========================================
+6. ESP32 Introduction to programming:
+https://www.bilibili.com/video/BV1eRg7exEcT?spm_id_from=333.788.videopod.episodes&vd_source=4d0c1fe4b67b2edc75aeca753db63516
+
+========================================
+7. ESP32 Development example:
+https://www.bilibili.com/video/BV1X34y1M7L8/?spm_id_from=333.999.0.0&vd_source=4d0c1fe4b67b2edc75aeca753db63516
+
+=========================================
+8. VSCode software official link
+https://code.visualstudio.com
+
+=========================================
+9. ESP-IDF (Windows) Software download link
+https://dl.espressif.cn/dl/esp-idf/
+
+=========================================
+10. ESP32-C2 Programming Guide:
+https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32c2/get-started/index.html

@@ -1,0 +1,9 @@
+1. Wiring method
+https://docs.espressif.com/projects/esp-at/zh_CN/release-v3.0.0.0/esp32c2/Get_Started/Hardware_connection.html
+
+
+2. Firmware burning
+https://blog.csdn.net/qq_51516964/article/details/126522984
+
+https://blog.csdn.net/thisway_diy/article/details/117449614
+
